@@ -1,0 +1,24 @@
+Experimental Thermogravimetric Data Provenance
+=================================================
+
+1. Primary Reference:
+   Grønli, M. G., Várhegyi, G., Di Blasi, C. (2002).
+   "Thermogravimetric Analysis and Devolatilization Kinetics of Wood."
+   Industrial & Engineering Chemistry Research, 41(17), 4201–4208.
+   DOI: 10.1021/ie0201157
+
+2. Digitization Source:
+   Figure 1 (hardwoods panel, European beech / Fagus sylvatica devolatilization curve).
+   - data/gronli_2002_beech_TG.csv: Normalized sample mass (m / m0) as a function of temperature (K).
+   - data/gronli_2002_beech_DTG.csv: Devolatilization rate (-dm/dt / m0, s^-1) as a function of temperature (K).
+
+3. Methodology & Uncertainty:
+   Pixel coordinates were extracted from high-resolution vector/raster renderings of Figure 1 
+   using calibrated orthogonal axes.
+   - Standard digitization extraction uncertainty: 1-sigma = 0.012719 daf (dry-ash-free mass fraction).
+   - Note: These files represent independently digitized coordinates for validation and 
+     benchmarking purposes, not author-supplied raw electronic data logger output.
+
+4. Copyright Notice:
+   The underlying experimental curves and figures are Copyright © 2002 American Chemical Society (ACS).
+   Digitized numerical points are included here under fair academic use for model validation.
