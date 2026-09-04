@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "biomass-pyrolysis-kinetics-package-beechwood"
+version = "0.1.0"
+description = "European beech (Fagus sylvatica) 0-D pyrolysis kinetics: CRECK/RAC-aligned mechanism and Gronli TGA benchmark"
+readme = "README.md"
+authors = [
+    { name = "Ruslan Akbarzade", email = "ruslan.akbarr@gmail.com" }
+]
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = [
+    "cantera==3.2.0",
+    "scipy>=1.10.0",
+    "numpy>=1.24.0",
+    "matplotlib>=3.7.0",
+    "pillow>=9.0.0",
+]
+
+[project.optional-dependencies]
+test = [
+    "pytest>=7.0.0",
+]
