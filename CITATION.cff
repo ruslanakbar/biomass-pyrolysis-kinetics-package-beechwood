@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this benchmark software or mechanism realization, please cite it as below."
+title: "European Beech (Fagus sylvatica) 0-D Pyrolysis Kinetics: CRECK/RAC-Aligned Mechanism and Grønli TGA Benchmark"
+version: 0.1.0
+date-released: 2026-09-04
+authors:
+  - family-names: Akbarzade
+    given-names: Ruslan
+    email: ruslan.akbarr@gmail.com
+license: MIT
+repository-code: "https://github.com/ruslanakbar/biomass-pyrolysis-kinetics-package-beechwood"
+abstract: "A standalone 0-D prescribed-temperature implementation and validation benchmark for European beech (Fagus sylvatica) devolatilization kinetics using a CRECK/RAC-aligned detailed chemical mechanism."
+keywords:
+  - biomass pyrolysis
+  - chemical kinetics
+  - thermogravimetric analysis
+  - European beech
+  - Cantera

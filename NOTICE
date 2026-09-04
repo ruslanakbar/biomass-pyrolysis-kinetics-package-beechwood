@@ -1,0 +1,27 @@
+European Beech (Fagus sylvatica) 0-D Pyrolysis Kinetics Benchmark
+Copyright (c) 2026 Ruslan Akbarzade
+
+This product includes software, models, and data developed by third parties:
+
+1. CRECK Biomass Pyrolysis Kinetic Scheme & Thermodynamics:
+   The kinetic mechanism topology, reaction equations, rate parameters, and NASA-7 
+   thermodynamic polynomials for biomass pseudo-species and trapped metaplast 
+   intermediates are derived from the CRECK Modeling Group (Politecnico di Milano),
+   specifically the CRECK BIO.solid / BIO.CKT repository (upstream commit 
+   640d5b492d849e33c08bfbbd9d3de25dd074c9a4) and published literature:
+   - Ranzi, E. et al. (2008), Energy Fuels 22(6), 4292-4300.
+   - Ranzi, E. et al. (2017), ACS Sustainable Chem. Eng. 5(4), 2867-2881.
+   - Debiagi, P. E. A. et al. (2015), Energy Fuels 29(10), 6544-6555.
+   - Debiagi, P. E. A. et al. (2018), J. Anal. Appl. Pyrolysis 134, 326-335.
+   - Anca-Couce, A., Obernberger, I. (2016), Fuel 167, 158-167.
+   - Anca-Couce, A., Sommersacher, P., Scharler, R. (2017), J. Anal. Appl. Pyrolysis 127, 411-425.
+   Use of this kinetic scheme in scientific research requires citation of the 
+   original CRECK and RAC publications as documented in README.md.
+
+2. Digitized Experimental Thermogravimetric Data:
+   The experimental coordinates in data/gronli_2002_beech_TG.csv and 
+   data/gronli_2002_beech_DTG.csv were independently digitized from Figure 1 of:
+   - Grønli, M. G., Várhegyi, G., Di Blasi, C. (2002), "Thermogravimetric Analysis
+     and Devolatilization Kinetics of Wood", Ind. Eng. Chem. Res. 41(17), 4201-4208.
+   Original figure and experimental data Copyright (c) 2002 American Chemical Society (ACS).
+   Digitized coordinates are provided solely for academic validation and benchmarking comparison.
