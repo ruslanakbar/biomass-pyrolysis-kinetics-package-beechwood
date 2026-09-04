@@ -1,0 +1,20 @@
+{
+  "adopted": {
+    "final_solid_yield_daf": 0.19477346553777553,
+    "peak_temperature_K": 622.0818,
+    "peak_dtg_s_inv": 0.00091744,
+    "mass_closure_error": 6.661338147750939e-15
+  },
+  "sensitivity_average_hardwood": {
+    "final_solid_yield_daf": 0.20587991214632023,
+    "peak_temperature_K": 621.8139,
+    "peak_dtg_s_inv": 0.00091747,
+    "mass_closure_error": 5.995204332975845e-15
+  },
+  "sensitivity_44_34_tgl": {
+    "final_solid_yield_daf": 0.18286984738318385,
+    "peak_temperature_K": 622.1332,
+    "peak_dtg_s_inv": 0.00095745,
+    "mass_closure_error": 1.7763568394002505e-15
+  }
+}
